@@ -7,10 +7,10 @@ This project was motivated by the need for hardware for the acquisition of the b
 
 ##ARCHITECTURE OVERVIEW
 ###Features
-* [ADS1299](http://www.ti.com/product/ADS1299)providing 8 simultaneous bipolar channels at 24 bit resolution. 
+* [ADS1299](http://www.ti.com/product/ADS1299) providing 8 simultaneous bipolar channels at 24 bit resolution. 
 * Allows multiple stacking of other ADS_BP boards allowing higher channel acquisition with the ability to set Master/Slave status with jumpers
 * opto-isolated USB port .
 * Allows RC filtering of input signals (optional)
 * Leads' shielding amplifier (optional)
-* Programmable Gain: 1
+* Programmable Gain: 1, 2, 4, 6, 8, 12, 24
 
