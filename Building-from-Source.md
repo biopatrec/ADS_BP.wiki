@@ -6,12 +6,11 @@ The ALC firmware is part of an open-source project designed to help provide an e
 
 **Before you begin:**
 
-The following packages are needed to build the firmware:
-
- - [Code Compositor Studio (CCS)](http://www.ti.com/tool/ccstudio)
- - [TivaWare for C Series](http://www.ti.com/tool/sw-tm4c)
+You will need to install [Code Compositor Studio (CCS)](http://www.ti.com/tool/ccstudio) to compile the firmware.
 
 If you are unfamiliar with CCS, firmware development, or the capabilities of the Tiva Launchpad, you may want to review some of the tutorial projects provided by Texas Instruments [here](http://software-dl.ti.com/trainingTTO/trainingTTO_public_sw/GSW-TM4C123G-LaunchPad/TM4C123G_LaunchPad_Workshop_Workbook.pdf). The tutorial also provides instructions on how to install CCS with the correct toolchain for the ARM processor and set up any necessary dependancies.
+
+Note that, for this project, it is not necessary to install the TivaWare library suite.
 
 **Download the Source:**
 
@@ -23,8 +22,3 @@ $ git clone https://github.com/biopatrec/ADS_BP.git ADS_BP
 **Compiling the Project:**
 
 Import the project into CCS using the File->Import dialog and select the folder downloaded above. Once the project is loaded, selecting the `Build` option should compile the appropriate firmware.
-
-**Note:** Make sure all the linked resources are resolved correctly. If any are not found, have changed version, or were installed to a non-standard path, correct the links (namely, the `TIVAWARE_INSTALL` path variable) before proceeding. Linked resource paths can be changed under the following sections of the project properties dialog:
-- "Path Variables" tab under `Resource->Linked Resources`
-- "Variables" tab under `Build`
-- `Build->ARM Linker->File Search Path`
