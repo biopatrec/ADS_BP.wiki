@@ -22,3 +22,7 @@ $ git clone https://github.com/biopatrec/ADS_BP.git ADS_BP
 **Compiling the Project:**
 
 Import the project into CCS using the File->Import dialog and select the folder downloaded above. Once the project is loaded, selecting the `Build` option should compile the appropriate firmware.
+
+**Troubleshooting**
+
+Depending on which options were selected during Code Composer Studio, importing the project into CCS may fail with a warning about not having the correct compiler installed. If this happens, open the CCS App Center, and install the ```TI ARM Compiler```. Then, try importing the project again.
