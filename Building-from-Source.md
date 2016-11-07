@@ -1,6 +1,8 @@
-# ALC Firmware
+# ADS_BP Firmware
 
-The ALC firmware is part of an open-source project designed to help provide an extensible, low cost solution for bioelectric signal acquisition. It is designed to run on a [Texas Instruments Tiva C-series Launchpad](http://www.ti.com/tool/ek-tm4c123gxl) board in conjunction with a [Texas Instruments ADS1299 analog front-end](http://www.ti.com/product/ADS1299) and the [BioPatRec](https://github.com/biopatrec/biopatrec/wiki) software suite.
+The ADS_BP firmware is part of an open-source project designed to help provide an extensible, low cost solution for bioelectric signal acquisition. It is designed to run on a [Texas Instruments Tiva C-series Launchpad](http://www.ti.com/tool/ek-tm4c123gxl) board in conjunction with a [Texas Instruments ADS1299 analog front-end](http://www.ti.com/product/ADS1299) and the [BioPatRec](https://github.com/biopatrec/biopatrec/wiki) software suite.
+
+Documentation about the project can be found [here](http://biopatrec.github.io/ADS_BP/)
 
 ### Building from Source
 
