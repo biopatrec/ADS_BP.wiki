@@ -1,0 +1,3 @@
+Design file for the ADS_BP printed-circuit-board (PCB) are provided freely in this project. The board was designed with [DipTrace](http://diptrace.com/) software and thought as a module that can be plugged on the top of the Tiva board, namely also [booster-pack](http://www.ti.com/lsds/ti/tools-software/launchpads/boosterpacks/select/select.page).
+
+The board provides an isolated USB port that should be used for safely acquiring data, thus always keeping the subject isolated from main power lines. However, since no power transfer is possible through this USB port the system cannot be powered from it. For this reason a regulated 5 Volts voltage must be provided. A battery and a simple voltage regulator are the easiest way to power it. 
